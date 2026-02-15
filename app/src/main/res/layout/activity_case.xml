@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <include
+        android:id="@+id/header"
+        layout="@layout/header_layout" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="Инструменты"
+            android:textSize="20sp"
+            android:textColor="@color/text.primary"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                app:strokeColor="@color/info.main"
+                app:strokeWidth="2dp"
+                android:backgroundTint="@color/white"
+                android:id="@+id/btn_fingerprint">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@color/info.background"
+                        app:cardCornerRadius="30dp"
+                        app:strokeWidth="0dp">
+
+                        <ImageView
+                            android:layout_width="50dp"
+                            android:layout_height="55dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_fingerprint_blue" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="37dp"
+                        android:layout_marginTop="8dp"
+                        android:breakStrategy="simple"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:paddingHorizontal="8dp"
+                        android:text="Сканирование отпечатка"
+                        android:textAlignment="center"
+                        android:textSize="14sp"
+                        android:textColor="@color/text.primary"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                app:strokeColor="@color/success.main"
+                app:strokeWidth="2dp"
+                android:backgroundTint="@color/white"
+                android:id="@+id/btn_photo">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@color/success.background"
+                        app:cardCornerRadius="30dp"
+                        app:strokeWidth="0dp">
+
+                        <ImageView
+                            android:layout_width="50dp"
+                            android:layout_height="55dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_camera_case_screen" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="37dp"
+                        android:layout_marginTop="8dp"
+                        android:breakStrategy="simple"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:paddingHorizontal="8dp"
+                        android:text="Фотофиксация"
+                        android:textAlignment="center"
+                        android:textSize="14sp"
+                        android:textColor="@color/text.primary"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                app:strokeColor="@color/error.main"
+                app:strokeWidth="2dp"
+                android:backgroundTint="@color/white"
+                android:id="@+id/btn_video">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@color/error.background"
+                        app:cardCornerRadius="30dp"
+                        app:strokeWidth="0dp">
+
+                        <ImageView
+                            android:layout_width="50dp"
+                            android:layout_height="55dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_videocamera" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="37dp"
+                        android:layout_marginTop="8dp"
+                        android:breakStrategy="simple"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:paddingHorizontal="8dp"
+                        android:text="Видеофиксация"
+                        android:textAlignment="center"
+                        android:textSize="14sp"
+                        android:textColor="@color/text.primary"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                app:strokeColor="@color/warning.main"
+                app:strokeWidth="2dp"
+                android:backgroundTint="@color/white"
+                android:id="@+id/btn_note">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@color/warning.background"
+                        app:cardCornerRadius="30dp"
+                        app:strokeWidth="0dp">
+
+                        <ImageView
+                            android:layout_width="50dp"
+                            android:layout_height="55dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_document_text" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="37dp"
+                        android:layout_marginTop="8dp"
+                        android:breakStrategy="simple"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:paddingHorizontal="8dp"
+                        android:text="Заметка"
+                        android:textAlignment="center"
+                        android:textSize="14sp"
+                        android:textColor="@color/text.primary"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                app:strokeColor="@color/purple.main"
+                app:strokeWidth="2dp"
+                android:backgroundTint="@color/white"
+                android:id="@+id/btn_geo">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@color/purple.light"
+                        app:cardCornerRadius="30dp"
+                        app:strokeWidth="0dp">
+
+                        <ImageView
+                            android:layout_width="50dp"
+                            android:layout_height="55dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_location_pin" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="37dp"
+                        android:layout_marginTop="8dp"
+                        android:breakStrategy="simple"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:paddingHorizontal="8dp"
+                        android:text="Геолокация"
+                        android:textAlignment="center"
+                        android:textSize="14sp"
+                        android:textColor="@color/text.primary"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                app:strokeColor="@color/primary.main"
+                app:strokeWidth="2dp"
+                android:backgroundTint="@color/white"
+                android:id="@+id/btn_db">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@color/info.background"
+                        app:cardCornerRadius="30dp"
+                        app:strokeWidth="0dp">
+
+                        <ImageView
+                            android:layout_width="50dp"
+                            android:layout_height="55dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_database" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="37dp"
+                        android:layout_marginTop="8dp"
+                        android:breakStrategy="simple"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:paddingHorizontal="8dp"
+                        android:text="База данных"
+                        android:textAlignment="center"
+                        android:textSize="14sp"
+                        android:textColor="@color/text.primary"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

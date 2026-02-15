@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/primary.dark">
+    <item>
+        <selector>
+            <!-- Нажатое состояние -->
+            <item android:state_pressed="true">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/primary.dark"/>
+                    <corners android:radius="8dp"/>
+                </shape>
+            </item>
+
+            <!-- Отключенное состояние -->
+            <item android:state_enabled="false">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/gray.300"/>
+                    <corners android:radius="8dp"/>
+                </shape>
+            </item>
+
+            <!-- Обычное состояние -->
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/primary.main"/>
+                    <corners android:radius="8dp"/>
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

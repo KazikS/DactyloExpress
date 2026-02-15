@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary -->
+    <color name="primary.main">#2563EB</color>
+    <color name="primary.dark">#1E40AF</color>
+    <color name="primary.light">#3B82F6</color>
+    <color name="primary.lighter">#60A5FA</color>
+    <color name="primary.pale">#DBEAFE</color>
+
+    <!-- Background -->
+    <color name="background.dark">#111827</color>
+
+    <!-- Text -->
+    <color name="text.primary">#1F2937</color>
+    <color name="text.secondary">#6B7280</color>
+    <color name="text.tertiary">#9CA3AF</color>
+
+    <!-- Success -->
+    <color name="success.main">#10B981</color>
+    <color name="success.dark">#059669</color>
+    <color name="success.light">#34D399</color>
+    <color name="success.background">#D1FAE5</color>
+    <color name="success.border">#A7F3D0</color>
+
+    <!-- Error -->
+    <color name="error.main">#DC2626</color>
+    <color name="error.dark">#B91C1C</color>
+    <color name="error.background">#FEE2E2</color>
+    <color name="error.border">#FECACA</color>
+
+    <!-- Info -->
+    <color name="info.main">#3B82F6</color>
+    <color name="info.dark">#1E40AF</color>
+    <color name="info.background">#DBEAFE</color>
+    <color name="info.border">#93C5FD</color>
+
+    <!-- Warning -->
+    <color name="warning.main">#F59E0B</color>
+    <color name="warning.background">#FEF3C7</color>
+
+    <!-- Purple -->
+    <color name="purple.main">#8B5CF6</color>
+    <color name="purple.dark">#7C3AED</color>
+    <color name="purple.light">#D2C1F6</color>
+
+    <!-- Border -->
+    <color name="border.main">#D1D5DB</color>
+    <color name="border.dark">#9CA3AF</color>
+    <color name="border.light">#E5E7EB</color>
+
+    <!-- Gray Scale -->
+    <color name="gray.50">#F9FAFB</color>
+    <color name="gray.100">#F3F4F6</color>
+    <color name="gray.200">#E5E7EB</color>
+    <color name="gray.300">#D1D5DB</color>
+    <color name="gray.400">#9CA3AF</color>
+    <color name="gray.500">#6B7280</color>
+    <color name="gray.600">#4B5563</color>
+    <color name="gray.700">#374151</color>
+    <color name="gray.800">#1F2937</color>
+    <color name="gray.900">#111827</color>
+</resources>

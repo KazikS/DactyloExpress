@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Хедер -->
+    <include layout="@layout/header_layout" />
+
+    <!-- Основной контент с прокруткой -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:background="@color/gray.300">
+
+                <ImageView
+                    android:id="@+id/iv_person_photo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_plug"/>
+
+                <!-- Placeholder текст -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="96dp"
+                        android:layout_height="96dp"
+                        app:tint="@color/gray.500"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="ФОТО"
+                        android:textColor="@color/gray.600"
+                        android:textSize="14sp"/>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!-- Основная информация -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- ФИО -->
+                <TextView
+                    android:id="@+id/tv_fio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ФИО: Иванов Иван Иванович"
+                    android:textColor="@color/text.secondary"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <TextView
+                    android:id="@+id/tv_propiska"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text.primary"
+                    android:textSize="12sp"
+                    android:text="Прописка: ул. Первая, дом 2, кв. 3"
+                    android:layout_marginBottom="12dp">
+                </TextView>
+
+                <!-- Фактическое место проживания -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Фактическое место проживания:"
+                        android:textColor="@color/text.primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/tv_fact_address"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ул. Вторая, дом 3, кв. 4"
+                        android:textColor="@color/text.primary"
+                        android:textSize="12sp"
+                        android:layout_marginTop="2dp"/>
+                </LinearLayout>
+
+                <!-- Кличка -->
+                <TextView
+                    android:id="@+id/tv_klichka"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text.primary"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="16dp"
+                    android:text="Кличка: Ветер">
+                </TextView>
+
+                <!-- Разделитель -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/border.light"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- СЕКЦИЯ 1: Судимости (Expandable) -->
+                <LinearLayout
+                    android:id="@+id/section_sudimosti_header"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="8dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Судимости"
+                        android:textColor="@color/text.primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold"/>
+
+                    <!-- Badge с количеством -->
+                    <TextView
+                        android:id="@+id/tv_sudimosti_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3"
+                        android:textColor="@color/error.dark"
+                        android:textSize="12sp"
+                        android:background="@drawable/bg_badge_red"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="4dp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <!-- Chevron icon -->
+                    <ImageView
+                        android:id="@+id/iv_sudimosti_chevron"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_chevron_down"
+                        app:tint="@color/text.secondary"/>
+                </LinearLayout>
+
+                <!-- RecyclerView для судимостей -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_sudimosti"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone"
+                    android:nestedScrollingEnabled="false"/>
+
+                <!-- Разделитель -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/border.light"
+                    android:layout_marginVertical="12dp"/>
+
+                <!-- СЕКЦИЯ 2: Связь с судимыми лицами (Expandable) -->
+                <LinearLayout
+                    android:id="@+id/section_svyazi_header"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="8dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Связь с судимыми лицами"
+                        android:textColor="@color/text.primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold"/>
+
+                    <!-- Badge с количеством -->
+                    <TextView
+                        android:id="@+id/tv_svyazi_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4"
+                        android:textColor="#C2410C"
+                        android:textSize="12sp"
+                        android:background="@drawable/bg_badge_orange"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="4dp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <!-- Chevron icon -->
+                    <ImageView
+                        android:id="@+id/iv_svyazi_chevron"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_chevron_down"
+                        app:tint="@color/text.secondary"/>
+                </LinearLayout>
+
+                <!-- RecyclerView для связей -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_svyazi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone"
+                    android:nestedScrollingEnabled="false"/>
+
+                <!-- Разделитель -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/border.light"
+                    android:layout_marginVertical="12dp"/>
+
+                <!-- СЕКЦИЯ 3: Административные наказания (Expandable) -->
+                <LinearLayout
+                    android:id="@+id/section_admin_header"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="8dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Административные наказания"
+                        android:textColor="@color/text.primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold"/>
+
+                    <!-- Badge с количеством -->
+                    <TextView
+                        android:id="@+id/tv_admin_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2"
+                        android:textColor="#A16207"
+                        android:textSize="12sp"
+                        android:background="@drawable/bg_badge_yellow"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="4dp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <!-- Chevron icon -->
+                    <ImageView
+                        android:id="@+id/iv_admin_chevron"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_chevron_down"
+                        app:tint="@color/text.secondary"/>
+                </LinearLayout>
+
+                <!-- RecyclerView для админ. наказаний -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_admin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone"
+                    android:nestedScrollingEnabled="false"/>
+
+            </LinearLayout>
+
+            <!-- Предупреждение (если есть) -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_warning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="@color/error.background"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_marginTop="2dp"
+                        android:src="@drawable/ic_alert_triangle"
+                        app:tint="@color/error.main"/>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="12dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Внимание!"
+                            android:textColor="@color/error.dark"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="4dp"/>
+
+                        <TextView
+                            android:id="@+id/tv_warning_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Лицо находится в федеральном розыске с 15.03.2024. При обнаружении необходимо немедленно сообщить в дежурную часть."
+                            android:textColor="@color/error.dark"
+                            android:textSize="12sp"
+                            android:lineSpacingMultiplier="1.3"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Кнопки действий -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@color/white"
+                android:elevation="4dp">
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/Widget.DactyloExpress.Button.Filled"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="16dp"
+                    android:text="Добавить к делу"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

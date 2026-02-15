@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Фото -->
+    <external-files-path
+        name="photos"
+        path="Pictures/" />
+
+    <!-- Видео -->
+    <external-files-path
+        name="videos"
+        path="Movies/" />
+
+    <!-- Все внешние файлы приложения -->
+    <external-files-path
+        name="external_files"
+        path="." />
+</paths>

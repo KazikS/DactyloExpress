@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DactyloExpress" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+    <style name="Widget.DactyloExpress.Button.Filled" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/Shape.DactyloExpress.Button.Filled</item>
+        <item name="backgroundTint">@color/primary.main</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Widget.DactyloExpress.Button.Unfilled" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/Shape.DactyloExpress.Button.Unfilled</item>
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Shape.DactyloExpress.Button.Filled" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="Shape.DactyloExpress.Button.Unfilled" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="strokeColor">@color/black</item>
+    </style>
+
+
+    <style name="Theme.DactyloExpress" parent="Base.Theme.DactyloExpress" />
+</resources>

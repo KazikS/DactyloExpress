@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CardContainer">
+        <attr name="cardCornerRadius" format="dimension" />
+        <attr name="cardElevation" format="dimension" />
+        <attr name="cardBackgroundColor" format="color|reference" />
+        <attr name="cardStrokeColor" format="color" />
+        <attr name="cardStrokeWidth" format="dimension" />
+
+        <attr name="cardContentPadding" format="dimension" />
+        <attr name="cardContentPaddingTop" format="dimension" />
+        <attr name="cardContentPaddingBottom" format="dimension" />
+        <attr name="cardContentPaddingStart" format="dimension" />
+        <attr name="cardContentPaddingEnd" format="dimension" />
+
+        <attr name="cardContentGravity" format="enum">
+            <enum name="top" value="0" />
+            <enum name="center_vertical" value="1" />
+            <enum name="bottom" value="2" />
+        </attr>
+
+        <attr name="cardTopMargin" format="dimension" />
+    </declare-styleable>
+</resources>

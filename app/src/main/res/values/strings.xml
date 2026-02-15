@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Дактило-Экспресс</string>
+    <string name="app_name_subtitle">МВД РФ • Служебный доступ</string>
+    <string name="id_label">Служебный ID</string>
+    <string name="id_hint">Введите ID</string>
+    <string name="pwd_hint">Пароль</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_biometric">Войти по отпечатку</string>
+    <string name="sync_info">Последняя синхронизация: 23.11.2025 14:32</string>
+</resources>
